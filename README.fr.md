@@ -11,6 +11,9 @@ chaque seed donne une partie différente.
 ### ⬇️ [Télécharger la dernière version](../../releases/latest)
 Prends **DQM3-Randomizer-v1.0.zip** sur la page de la release (pas « Source code ») : la DLL du mod est dedans, dans le dossier `Mods`.
 
+### 💬 [Rejoindre la communauté Discord](https://discord.gg/RPmyrrx4re)
+Partage tes seeds et tes équipes, fais des courses avec tes amis, trouve de l'aide pour l'installation et signale les bugs.
+
 ---
 
 ## Fonctionnalités
@@ -140,8 +143,8 @@ lancement : aucun fichier du jeu n'est distribué ni modifié.
 
 ## Signaler un bug & contact
 
-Un bug ou une idée ? Contacte-moi sur **Discord : `wizzyyy9`**, ou ouvre une
-[issue](../../issues) sur ce dépôt.
+Un bug ou une idée ? Poste-le sur le **[serveur Discord de la communauté](https://discord.gg/RPmyrrx4re)**
+(#bug-reports), contacte-moi directement sur **Discord : `wizzyyy9`**, ou ouvre une [issue](../../issues) sur ce dépôt.
 
 Pour que je puisse corriger vite, envoie :
 - ton fichier de log : `MelonLoader\Latest.log` dans le dossier du jeu,
