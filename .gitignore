@@ -1,0 +1,29 @@
+# Données extraites du jeu (propriété de Square Enix) : NE JAMAIS PUBLIER
+data/
+build/
+docs/
+
+# Images perso du panneau
+assets/*
+!assets/LISEZMOI.txt
+
+# Fichiers générés
+output/
+publication/
+__pycache__/
+*.pyc
+src/DQM3Randomizer/obj/
+src/DQM3Randomizer/bin/
+*.log
+
+# Réglages locaux
+game_path.txt
+.nicegui/
+.claude/
+claude.md
+todo.md
+
+# Anciens outils / prototype Python
+tools/
+src/randomizer_engine.py
+src/monster_names.py
