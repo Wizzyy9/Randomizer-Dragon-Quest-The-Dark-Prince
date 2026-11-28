@@ -28,6 +28,30 @@ Get **DQM3-Randomizer-v1.0.zip** from the release page (not "Source code"): the 
 
 Combinable rules: **keep rank**, **keep family**, **include bosses**.
 
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/desert-giant-dragons.jpg" width="100%" alt="Giant dragons in the desert">
+  <br><i>Random sizes: giant dragons roaming the desert</i>
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/meadow.jpg" alt="Randomized monsters in a meadow"></td>
+    <td width="50%"><img src="screenshots/candy-land.jpg" alt="Randomized monsters in the candy land"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/volcano.jpg" alt="Randomized monster in the volcano"></td>
+    <td width="50%"><img src="screenshots/starry-night.jpg" alt="Randomized monster under the starry sky"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="screenshots/factory.jpg" width="50%" alt="Randomized monsters in the factory"></td>
+  </tr>
+</table>
+<p align="center"><i>Every monster in these screenshots was randomized — none of them normally live there.</i></p>
+
 - **Seed**: same seed + same options = exactly the same game. Perfect for racing a friend on the same run.
 - **Control panel in English and French** (FR / EN switch in the top right corner).
 - **Spoiler**: the mod writes a full spoiler log (names in your game's language), searchable from the panel.
@@ -53,9 +77,17 @@ Combinable rules: **keep rank**, **keep family**, **include bosses**.
 > The panel finds the game on its own (Steam libraries). If it can't, create a `game_path.txt`
 > file next to `app.py` containing the game folder, on a single line.
 
-### After changing options
-Click **Randomize** in the panel, then **restart the game**: the mod reads the config at startup.
-The spoiler is generated when the first area loads; then click **Reload** in the panel.
+### When does the randomization happen?
+As soon as you load your save and enter **any area** (even a town — no need to be somewhere
+with monsters), the mod randomizes everything and writes the spoiler log.
+
+### Viewing the spoiler
+Once you're in game, click the **Reload** button **in the control panel** to display the spoiler
+(what each monster became, recipes, drops…). This button only refreshes the panel — you don't need
+to reload anything in the game, and the randomizer works even if you never open the spoiler.
+
+### Changing options
+Click **Randomize** in the panel, then **restart the game**: the mod only reads the options at startup.
 
 ---
 

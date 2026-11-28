@@ -28,6 +28,30 @@ Prends **DQM3-Randomizer-v1.0.zip** sur la page de la release (pas « Source cod
 
 Règles combinables : **conserver le rang**, **conserver la famille**, **inclure les boss**.
 
+---
+
+## Captures d'écran
+
+<p align="center">
+  <img src="screenshots/desert-giant-dragons.jpg" width="100%" alt="Dragons géants dans le désert">
+  <br><i>Tailles aléatoires : des dragons géants dans le désert</i>
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/meadow.jpg" alt="Monstres randomisés dans une prairie"></td>
+    <td width="50%"><img src="screenshots/candy-land.jpg" alt="Monstres randomisés au pays des gâteaux"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/volcano.jpg" alt="Monstre randomisé dans le volcan"></td>
+    <td width="50%"><img src="screenshots/starry-night.jpg" alt="Monstre randomisé sous le ciel étoilé"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="screenshots/factory.jpg" width="50%" alt="Monstres randomisés dans l'usine"></td>
+  </tr>
+</table>
+<p align="center"><i>Tous les monstres de ces captures ont été randomisés : aucun ne vit là normalement.</i></p>
+
 - **Seed** : même seed + mêmes options = exactement la même partie. Idéal pour faire la même run qu'un ami.
 - **Panneau en français et en anglais** (bouton FR / EN en haut à droite).
 - **Spoiler** : le mod écrit un spoiler complet (noms dans la langue du jeu), consultable dans le panneau avec une recherche.
@@ -53,9 +77,17 @@ Règles combinables : **conserver le rang**, **conserver la famille**, **inclure
 > Le panneau trouve le jeu tout seul (bibliothèques Steam). S'il ne le trouve pas, crée un fichier
 > `game_path.txt` à côté de `app.py` contenant le dossier du jeu, sur une seule ligne.
 
-### Après avoir changé d'options
-Clique sur **Randomiser** dans le panneau, puis **relance le jeu** : le mod lit la config au démarrage.
-Le spoiler est généré au chargement de la première zone ; clique ensuite sur **Recharger** dans le panneau.
+### Quand la randomisation a-t-elle lieu ?
+Dès que tu charges ta sauvegarde et que tu entres dans **n'importe quelle zone** (même une ville, pas
+besoin d'être dans une zone avec des monstres), le mod randomise tout et écrit le spoiler.
+
+### Voir le spoiler
+Une fois en jeu, clique sur le bouton **Recharger** **du panneau** pour afficher le spoiler (ce que
+chaque monstre est devenu, les recettes, les butins…). Ce bouton rafraîchit seulement le panneau : il
+n'y a rien à recharger dans le jeu, et le randomizer marche même si tu n'ouvres jamais le spoiler.
+
+### Changer d'options
+Clique sur **Randomiser** dans le panneau, puis **relance le jeu** : le mod ne lit les options qu'au démarrage.
 
 ---
 
