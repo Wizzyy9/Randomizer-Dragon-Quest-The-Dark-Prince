@@ -8,6 +8,9 @@ every seed gives you a different game.
 
 > 🇫🇷 *[Version française](README.fr.md)*
 
+### ⬇️ [Download the latest version](../../releases/latest)
+Get **DQM3-Randomizer-v1.0.zip** from the release page (not "Source code"): the mod DLL is inside, in the `Mods` folder.
+
 ---
 
 ## Features

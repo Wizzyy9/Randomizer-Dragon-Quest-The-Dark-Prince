@@ -8,6 +8,9 @@ chaque seed donne une partie différente.
 
 > 🇬🇧 *[English version](README.md)*
 
+### ⬇️ [Télécharger la dernière version](../../releases/latest)
+Prends **DQM3-Randomizer-v1.0.zip** sur la page de la release (pas « Source code ») : la DLL du mod est dedans, dans le dossier `Mods`.
+
 ---
 
 ## Fonctionnalités
