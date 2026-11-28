@@ -103,6 +103,18 @@ lancement : aucun fichier du jeu n'est distribué ni modifié.
 
 ---
 
+## Signaler un bug & contact
+
+Un bug ou une idée ? Contacte-moi sur **Discord : `wizzyyy9`**, ou ouvre une
+[issue](../../issues) sur ce dépôt.
+
+Pour que je puisse corriger vite, envoie :
+- ton fichier de log : `MelonLoader\Latest.log` dans le dossier du jeu,
+- ta **seed** et les options cochées,
+- ce qui s'est passé, et à quel moment (sur la carte, en combat, au recrutement…).
+
+---
+
 ## Avertissement
 
 Mod de fan **non officiel**, sans lien avec Square Enix. *Dragon Quest* et tous les noms, personnages

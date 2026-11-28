@@ -103,6 +103,18 @@ redistributed or modified.
 
 ---
 
+## Bug reports & contact
+
+Found a bug or have a suggestion? Reach me on **Discord: `wizzyyy9`**, or open an
+[issue](../../issues) on this repository.
+
+To help me fix it quickly, please send:
+- your log file: `MelonLoader\Latest.log` in the game folder,
+- your **seed** and the options you enabled,
+- what happened, and when (on the map, in battle, while recruiting…).
+
+---
+
 ## Disclaimer
 
 **Unofficial** fan mod, not affiliated with Square Enix. *Dragon Quest* and all related names,
