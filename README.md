@@ -1,130 +1,117 @@
 # DQM3 Randomizer
 
-*par **wizzy***
+*by **wizzy***
 
-Randomizer pour **Dragon Quest Monsters : The Dark Prince** (version PC Steam).
-Monstres sauvages, recrues, starter, synthèses, compétences, objets, stats, tailles :
-chaque seed donne une partie différente.
+Randomizer for **Dragon Quest Monsters: The Dark Prince** (Steam PC version).
+Wild monsters, recruits, starter, synthesis, skills, items, stats, sizes:
+every seed gives you a different game.
 
-> *English summary below.*
+> 🇫🇷 *[Version française](README.fr.md)*
 
 ---
 
-## Fonctionnalités
+## Features
 
-| Option | Ce qu'elle fait |
+| Option | What it does |
 |---|---|
-| **Monstres sauvages** | Chaque monstre de la carte devient une autre espèce, y compris celles obtenues normalement par synthèse. Niveau, stats et chance de scout restent ceux de la zone. Visible aussi sur la carte. |
-| **Recrutement** | Le monstre recruté rejoint l'équipe sous une autre espèce. |
-| **Starter** | Le tout premier monstre de la partie est tiré au hasard (nouvelle partie requise). |
-| **Synthèse** | Chaque recette donne une espèce au hasard, de n'importe quel rang. Toutes les espèces restent obtenables. |
-| **Compétences** | Chaque espèce reçoit des compétences tirées au hasard (recrues, synthèses, ennemis). |
-| **Objets** | Coffres, objets au sol et butin des monstres contiennent n'importe quel objet. Les objets importants de l'histoire ne bougent pas. |
-| **Stats full random** | Chaque stat de chaque monstre sauvage est tirée entre 1 et 999. Le monstre recruté les garde. |
-| **Taille aléatoire** | Chaque monstre sauvage a une taille au hasard, visible sur la carte et identique en combat. |
+| **Wild monsters** | Every monster on the map becomes another species, including species normally only obtainable through synthesis. Level, stats and scout chance stay those of the area. Also visible on the map. |
+| **Recruiting** | The recruited monster joins your party as another species. |
+| **Starter** | Your very first monster is random (requires a new game). |
+| **Synthesis** | Every recipe gives a random species, of any rank. Every species remains obtainable. |
+| **Skills** | Every species gets random skills (recruits, synthesis, enemies). |
+| **Items** | Chests, ground items and monster drops can contain any item. Key story items are never changed. |
+| **Full random stats** | Every stat of every wild monster is rolled between 1 and 999. Recruited monsters keep them. |
+| **Random size** | Every wild monster gets a random size, visible on the map and the same in battle. |
 
-Règles combinables : **conserver le rang**, **conserver la famille**, **inclure les boss**.
+Combinable rules: **keep rank**, **keep family**, **include bosses**.
 
-- **Seed** : même seed + mêmes options = exactement la même partie. Idéal pour faire la même run qu'un ami.
-- **Panneau en français et en anglais** (bouton FR / EN en haut à droite).
-- **Spoiler** : le mod écrit un spoiler complet (noms dans la langue du jeu), consultable dans le panneau avec une recherche.
-- **Rien n'est modifié sur le disque** : tout se passe en mémoire, à chaque lancement du jeu. Désinstaller = supprimer la DLL.
-
----
-
-## Installation (joueurs)
-
-### Prérequis
-1. **Dragon Quest Monsters : The Dark Prince** sur Steam (PC).
-2. **[MelonLoader](https://github.com/LavaGang/MelonLoader/releases) 0.7.x** installé sur le jeu, puis **lancer le jeu une fois** (MelonLoader prépare ses fichiers au premier lancement).
-3. **[Python 3.10+](https://www.python.org/downloads/)** pour le panneau de contrôle (cocher *Add Python to PATH* à l'installation).
-
-### Étapes
-1. Télécharge la dernière version dans l'onglet **Releases** de ce dépôt.
-2. Copie `DQM3Randomizer.dll` dans le dossier `Mods` du jeu
-   (par défaut : `C:\Program Files (x86)\Steam\steamapps\common\DRAGON QUEST MONSTERS 3\Mods`).
-3. Extrais le reste du zip où tu veux, puis double-clique sur **`run_randomizer.bat`**.
-   Le panneau s'ouvre dans ton navigateur : `http://127.0.0.1:8282`.
-4. Choisis tes options et ta seed, clique sur **Randomiser**, puis lance le jeu.
-
-> Le panneau trouve le jeu tout seul (bibliothèques Steam). S'il ne le trouve pas, crée un fichier
-> `game_path.txt` à côté de `app.py` contenant le dossier du jeu, sur une seule ligne.
-
-### Après avoir changé d'options
-Clique sur **Randomiser** dans le panneau, puis **relance le jeu** : le mod lit la config au démarrage.
-Le spoiler est généré au chargement de la première zone ; clique ensuite sur **Recharger** dans le panneau.
+- **Seed**: same seed + same options = exactly the same game. Perfect for racing a friend on the same run.
+- **Control panel in English and French** (FR / EN switch in the top right corner).
+- **Spoiler**: the mod writes a full spoiler log (names in your game's language), searchable from the panel.
+- **Nothing is changed on disk**: everything happens in memory, every time the game starts. To uninstall, just delete the DLL.
 
 ---
 
-## Bon à savoir
+## Installation (players)
 
-- Le starter et les monstres déjà dans ta sauvegarde gardent leurs compétences ; les coffres déjà ouverts restent vides.
-- Les monstres du tutoriel, les boss et les combats scénarisés ne sont pas modifiés (sauf l'option *Inclure les boss* pour les monstres forts du terrain).
-- Une espèce n'apparaît à l'état sauvage qu'à un niveau où le jeu la fait apparaître normalement : un rang X en première zone sera faible… ou très fort, selon les options.
-- Mod testé avec MelonLoader 0.7.3. Une mise à jour du jeu peut le casser.
+### Requirements
+1. **Dragon Quest Monsters: The Dark Prince** on Steam (PC).
+2. **[MelonLoader](https://github.com/LavaGang/MelonLoader/releases) 0.7.x** installed on the game, then **start the game once** (MelonLoader sets up its files on first launch).
+3. **[Python 3.10+](https://www.python.org/downloads/)** for the control panel (check *Add Python to PATH* during installation).
+
+### Steps
+1. Download the latest version from the **Releases** tab of this repository.
+2. Copy `DQM3Randomizer.dll` into the game's `Mods` folder
+   (default: `C:\Program Files (x86)\Steam\steamapps\common\DRAGON QUEST MONSTERS 3\Mods`).
+3. Extract the rest of the zip anywhere you like, then double-click **`run_randomizer.bat`**.
+   The panel opens in your browser: `http://127.0.0.1:8282`.
+4. Pick your options and seed, click **Randomize**, then start the game.
+
+> The panel finds the game on its own (Steam libraries). If it can't, create a `game_path.txt`
+> file next to `app.py` containing the game folder, on a single line.
+
+### After changing options
+Click **Randomize** in the panel, then **restart the game**: the mod reads the config at startup.
+The spoiler is generated when the first area loads; then click **Reload** in the panel.
 
 ---
 
-## Compiler depuis les sources
+## Good to know
 
-Prérequis : **.NET SDK 8**, MelonLoader installé sur le jeu et le jeu lancé une fois.
+- The starter and monsters already in your save keep their skills; chests you already opened stay empty.
+- Tutorial monsters, bosses and scripted battles are not changed (except strong field monsters with the *Include bosses* option).
+- A species only appears in the wild at a level where the game normally spawns it: an X-rank in the first area can be weak… or very strong, depending on your options.
+- Tested with MelonLoader 0.7.3. A game update may break the mod.
+
+---
+
+## Building from source
+
+Requirements: **.NET SDK 8**, MelonLoader installed on the game and the game started once.
 
 ```
 build_mod.bat
 ```
 
-Le script compile `src/DQM3Randomizer` et copie la DLL dans le dossier `Mods` du jeu.
-Si le jeu n'est pas dans le dossier Steam par défaut, mets son chemin dans `game_path.txt`
-ou compile à la main :
+The script builds `src/DQM3Randomizer` and copies the DLL into the game's `Mods` folder.
+If the game is not in the default Steam folder, put its path in `game_path.txt`
+or build manually:
 
 ```
 dotnet build src\DQM3Randomizer\DQM3Randomizer.csproj -c Release -p:GameDir="D:\SteamLibrary\steamapps\common\DRAGON QUEST MONSTERS 3"
 ```
 
-### Structure
+### Project layout
 ```
-app.py                    Panneau de contrôle (NiceGUI) : options, seed, spoiler
-run_randomizer.bat        Lance le panneau
-build_mod.bat             Compile le mod
-src/DQM3Randomizer/       Mod MelonLoader (C#)
-  RandomizerCore.cs       Toute la logique de randomisation
-  MonsterDatabase.cs      Lecture des tables du jeu (espèces, rangs, familles, noms)
-  SpoilerLog.cs           Spoiler texte + JSON
-  ConfigBridge.cs         Lecture de la config écrite par le panneau
-  Patches/                Hooks Harmony (rencontres, tailles, recrutement, starter)
+app.py                    Control panel (NiceGUI): options, seed, spoiler
+run_randomizer.bat        Starts the panel
+build_mod.bat             Builds the mod
+src/DQM3Randomizer/       MelonLoader mod (C#)
+  RandomizerCore.cs       All the randomization logic
+  MonsterDatabase.cs      Reads the game's tables (species, ranks, families, names)
+  SpoilerLog.cs           Text + JSON spoiler log
+  ConfigBridge.cs         Reads the config written by the panel
+  Patches/                Harmony hooks (encounters, sizes, recruiting, starter)
 ```
 
-### Fonctionnement
-Le panneau écrit `Mods/DQM3Randomizer_config.json`. Au démarrage du jeu, le mod lit cette config,
-puis, quand le jeu a chargé ses tables, modifie en mémoire les tables du jeu (ennemis, espèces,
-recettes, objets…) à partir de la seed. Quelques hooks Harmony gèrent ce qui ne passe pas par
-les tables (taille sur la carte, recrue, starter). Toutes les données viennent du jeu lui-même au
-lancement : aucun fichier du jeu n'est distribué ni modifié.
+### How it works
+The panel writes `Mods/DQM3Randomizer_config.json`. When the game starts, the mod reads this config,
+then, once the game has loaded its tables, edits those tables in memory (enemies, species, recipes,
+items…) based on the seed. A few Harmony hooks handle what doesn't go through the tables (size on
+the map, recruits, starter). All data comes from the game itself at runtime: no game file is
+redistributed or modified.
 
 ---
 
-## English summary
+## Disclaimer
 
-Randomizer for **Dragon Quest Monsters: The Dark Prince** (Steam PC), as a MelonLoader mod plus a
-local web control panel. Randomizes wild monsters (including synthesis-only species), scouted
-monsters, the starter, synthesis recipes, skills, chests / ground items / monster drops, stats
-(1–999) and sizes. Seed-based and deterministic, generates a searchable spoiler. Everything happens
-in memory at runtime; no game file is modified or redistributed.
+**Unofficial** fan mod, not affiliated with Square Enix. *Dragon Quest* and all related names,
+characters and content belong to their respective owners. This repository contains no game data
+or game files. Back up your save before playing with mods.
 
-Install MelonLoader 0.7.x, run the game once, copy `DQM3Randomizer.dll` into the game's `Mods`
-folder, then run `run_randomizer.bat` (Python 3.10+) to pick options. The panel is available in English and French (FR / EN switch in the top right corner).
+Inspired by [dqmj2-randomizer](https://github.com/Wire0n-misc/dqmj2-randomizer).
 
----
+## License
 
-## Avertissement
-
-Mod de fan **non officiel**, sans lien avec Square Enix. *Dragon Quest* et tous les noms, personnages
-et contenus associés appartiennent à leurs propriétaires. Ce dépôt ne contient aucune donnée ni
-aucun fichier du jeu. Fais une copie de ta sauvegarde avant de jouer avec un mod.
-
-Inspiré de [dqmj2-randomizer](https://github.com/Wire0n-misc/dqmj2-randomizer).
-
-## Licence
-
-Code sous licence [MIT](LICENSE) © 2026 wizzy — tu peux le réutiliser et le modifier librement,
-en gardant la mention de copyright. La licence ne couvre que le code du projet, pas le jeu.
+Code released under the [MIT license](LICENSE) © 2026 wizzy — you're free to reuse and modify it,
+as long as you keep the copyright notice. The license only covers this project's code, not the game.
